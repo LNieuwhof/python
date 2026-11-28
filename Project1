@@ -7,13 +7,12 @@ expenses = [
     {"name": "Shopping", "amount": 85.00, "category": "Shopping"}
 ]
 
-for name, amount, category in [expense.values() for expense in expenses]:
-    print(name, amount, category)
+# for name, amount, category in [expense.values() for expense in expenses]:
+#     print(name, amount, category)
 
 def showe():
     for name, amount, category in [expense.values() for expense in expenses]:
         print(name, amount, category)
-        menu()
 
 def add(name, amount, category):
     print("")
@@ -51,41 +50,41 @@ def menu():
 menu()
 
 
-mselect = int(input("Choose an option (1-7): "))
+#mselect = int(input("Choose an option (1-7): "))
 
-while mselect < 1 or mselect > 7:
-    print("Wrong selection. Please choose between 1 and 7.")
+while True:
+    #if mselect < 1 or mselect > 7:
+       # print("Wrong selection. Please choose between 1 and 7.")
     mselect = int(input("Choose an option (1-7): "))
 
-if mselect == 1:
-    print("Add expense")
-    add("car", 5.75, "Transport")
-    for name, amount, category in [expense.values() for expense in expenses]:
-        print(name, amount, category)
-
-elif mselect == 2:
-    print("View expenses")
     
+    if mselect == 1:
+        print("Add expense")
+        add("car", 5.75, "Transport")
+        for name, amount, category in [expense.values() for expense in expenses]:
+            print(name, amount, category)
+    
+    
+    elif mselect == 2:
+        print("View expenses")
+        for name, amount, category in [expense.values() for expense in expenses]:
+            print(name, amount, category)
 
-elif mselect == 3:
-    print("Delete expense")
+    elif mselect == 3:
+        print("Delete expense")
 
-elif mselect == 4:
-    print("Calculate total")
+    elif mselect == 4:
+        print("Calculate total")
 
-elif mselect == 5:
-    print("Search expenses")
+    elif mselect == 5:
+        print("Search expenses")
 
-elif mselect == 6:
-    print("Edit expense")
+    elif mselect == 6:
+        print("Edit expense")
 
-elif mselect == 7:
-    print("Exit")
-
+    elif mselect == 7:
+        print("Exit")
+        break
 else:
     print("Wrong selection")
 
-print("You selected:", mselect)
-showe()
-
-#def add ():

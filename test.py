@@ -14,6 +14,16 @@ for name, amount, category in [expense.values() for expense in expenses]:
             "category": category
         })
 
-add('Car',5.75,'Transport')
+n1 = input("Enter Asset: ")
+n2 = input("Enter amount: ")
+n3 = input("Enter Category: ")
+
+if n2.isdigit():
+    n2 == n2
+else:
+    n2 = 0
+    
+
+add(n1,n2,n3)
 for name, amount, category in [expense.values() for expense in expenses]:
     print(name, amount, category)
