@@ -1,0 +1,21 @@
+#================================
+#       EXPENSE TRACKER
+#================================
+
+#1. Add expense
+#2. Show all expenses
+#3. Calculate total
+#4. Search by category
+#5. Show largest expense
+#6. Delete expense
+#7. Exit
+
+#Choose an option:
+
+
+#Create loop
+
+Def menu():
+    print("=" * 40)
+    print("")
+    print("1. Add expense")
