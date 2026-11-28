@@ -1,21 +1,91 @@
-#================================
-#       EXPENSE TRACKER
-#================================
-
-#1. Add expense
-#2. Show all expenses
-#3. Calculate total
-#4. Search by category
-#5. Show largest expense
-#6. Delete expense
-#7. Exit
-
-#Choose an option:
 
 
-#Create loop
+expenses = [
+    {"name": "Food", "amount": 45.50, "category": "Food"},
+    {"name": "Fuel", "amount": 70.00, "category": "Transport"},
+    {"name": "Internet", "amount": 40.00, "category": "Bills"},
+    {"name": "Shopping", "amount": 85.00, "category": "Shopping"}
+]
 
-Def menu():
-    print("=" * 40)
+for name, amount, category in [expense.values() for expense in expenses]:
+    print(name, amount, category)
+
+def showe():
+    for name, amount, category in [expense.values() for expense in expenses]:
+        print(name, amount, category)
+        menu()
+
+def add(name, amount, category):
+    print("")
+    print("=" * 30)
+    print("       ADD Expense")
+    print("=" * 30)
     print("")
     print("1. Add expense")
+    print("7. Exit")
+    print("")
+    showe()
+    expenses.append({
+    "name": name,
+    "amount": amount,
+    "category": category
+    })
+
+
+def menu():
+    print("")
+    print("=" * 30)
+    print("       EXPENSE TRACKER")
+    print("=" * 30)
+    print("")
+    print("1. Add expense")
+    print("2. Show all expenses" )
+    print("3. Calculate total")
+    print("4. Search by category")
+    print("5. Show largest expense")
+    print("6. Delete expense")
+    print("7. Exit")
+    print("")
+
+
+menu()
+
+
+mselect = int(input("Choose an option (1-7): "))
+
+while mselect < 1 or mselect > 7:
+    print("Wrong selection. Please choose between 1 and 7.")
+    mselect = int(input("Choose an option (1-7): "))
+
+if mselect == 1:
+    print("Add expense")
+    add("car", 5.75, "Transport")
+    for name, amount, category in [expense.values() for expense in expenses]:
+        print(name, amount, category)
+
+elif mselect == 2:
+    print("View expenses")
+    
+
+elif mselect == 3:
+    print("Delete expense")
+
+elif mselect == 4:
+    print("Calculate total")
+
+elif mselect == 5:
+    print("Search expenses")
+
+elif mselect == 6:
+    print("Edit expense")
+
+elif mselect == 7:
+    print("Exit")
+
+else:
+    print("Wrong selection")
+
+print("You selected:", mselect)
+showe()
+
+#def add ():
