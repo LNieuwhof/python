@@ -3,7 +3,7 @@ expenses = [45, 120, 35, 250, 80, 15, 300, 65]
 ex2 = []
 
 for e in expenses:
-    if e >= 100:
+    if e >= 50:
         ex2.append(e)
 
 print(ex2)
