@@ -1,6 +1,9 @@
-numbers = [1, 2, 3, 4, 5]
+numbers = {"a": 10, "b": 25, "c": 5, "d": 40}
 
-new_numbers = [n + 2 for n in numbers]
+result = {
+    key: value
+    for key, value in numbers.items()
+    if key != "c"
+}
 
-print(new_numbers)
-
+print(result)
