@@ -7,28 +7,23 @@ expenses = [
     {"name": "Shopping", "amount": 85.00, "category": "Shopping"}
 ]
 
+
 # for name, amount, category in [expense.values() for expense in expenses]:
 #     print(name, amount, category)
+def pause():
+    print("")
+    input("Enter to Continue")
 
 def showe():
     for name, amount, category in [expense.values() for expense in expenses]:
         print(name, amount, category)
 
 def add(name, amount, category):
-    print("")
-    print("=" * 30)
-    print("       ADD Expense")
-    print("=" * 30)
-    print("")
-    print("1. Add expense")
-    print("7. Exit")
-    print("")
-    showe()
-    expenses.append({
-    "name": name,
-    "amount": amount,
-    "category": category
-    })
+        expenses.append({
+            "name": name,
+            "amount": amount,
+            "category": category
+        })
 
 
 def menu():
@@ -55,26 +50,66 @@ menu()
 while True:
     #if mselect < 1 or mselect > 7:
        # print("Wrong selection. Please choose between 1 and 7.")
+    menu()
+    print("")
     mselect = int(input("Choose an option (1-7): "))
 
     
     if mselect == 1:
+        print("")
         print("Add expense")
-        add("car", 5.75, "Transport")
-        for name, amount, category in [expense.values() for expense in expenses]:
-            print(name, amount, category)
-    
+        print("===========")
+
+        n1 = input("Enter Asset: ")
+        n2 = input("Enter amount: ")
+        n3 = input("Enter Category: ")
+
+        if n2.isdigit():
+             n2 == n2
+        else:
+             n2 = 0.0
+
+
+        add(n1,n2,n3)
+
+        #for name, amount, category in [expense.values() for expense in expenses]:
+         #   print(name, amount, category)
+        pause()    
     
     elif mselect == 2:
+        print("")
         print("View expenses")
+        print("=============")
+        print("")
         for name, amount, category in [expense.values() for expense in expenses]:
             print(name, amount, category)
+        pause()
 
     elif mselect == 3:
-        print("Delete expense")
+        print("")
+        print("Calculate total")
+        print("===============")
+        print("")
+        total = 0
+        for name, amount, category in [expense.values() for expense in expenses]:
+            #print(name, amount, category)
+            total += float(amount)
+        print("Total Calculated:", total)
+
+        pause()
 
     elif mselect == 4:
-        print("Calculate total")
+        print("")
+        print("Search by category")
+        print("==================")
+        print("")
+        cat = input("Enter Catecory: ")
+        for name, amount, category in [expense.values() for expense in expenses]:
+            #print(name, amount, category)
+            if cat == category:
+                print(name, amount, category)
+
+        pause()
 
     elif mselect == 5:
         print("Search expenses")
