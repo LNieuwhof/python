@@ -23,10 +23,14 @@ while True:
     if info == 0:
         break
 
-    print(type(info))
             
     for e in expenses:
         if e == info:
             print("Got it")
         
 
+     # check if search exist - bit dumb
+
+    for e in expenses:
+        if e == info:
+           print("Thanks it is here")
