@@ -109,13 +109,47 @@ while True:
             if cat == category:
                 print(name, amount, category)
 
-        pause()
+            pause()
 
     elif mselect == 5:
-        print("Search expenses")
+        print("")
+        print("Show largest expense")
+        print("====================")
+        print("")
+
+        largest = max(expenses, key=lambda x: float(x["amount"]))
+
+        print(f"Largest expense: {largest['name']}")    
+        print(f"Amount: {float(largest['amount']):.2f}")
+
+        
+        #for name, amount, category in [expense.values() for expense in expenses]:
+            #print(name, amount, category)
+
+        pause()
+
+
 
     elif mselect == 6:
-        print("Edit expense")
+        print("")
+        print("Delete expense")
+        print("================")
+
+        search = input("Enter expense name to delete: ").lower()
+
+        found = False
+
+        for expense in expenses:
+            if expense["name"].lower() == search:
+                expenses.remove(expense)
+                print(f"{expense['name']} successfully deleted.")
+                found = True
+                break
+
+        if not found:
+            print("Expense not found.")
+
+        pause()
 
     elif mselect == 7:
         print("Exit")
