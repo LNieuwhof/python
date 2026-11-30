@@ -7,19 +7,23 @@ car = [
 ]
 
 search = "ISUZU"
-new_car = { }
 
 car.extend([ 
                 { "name": "ISUZU", "amount": 20000}
             ])
 
-car.append({"name": "Koos"})
 
-for items in car:
-      print(items.get("name"))
-      print(items.keys())
+for item in car:
+      #print(items.get("name"))
+      #print(items.values())
+     for key,value in item.items():
 
-
+        if value == "ford":
+         item.update({"name": "Beppie"})
+         car.append({"name": "Koos"})
+         print("--->",item)
+      
+        print(item.get("name"))
 
 
 # for item in car:
