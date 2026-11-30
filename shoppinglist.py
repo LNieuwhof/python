@@ -16,19 +16,6 @@ shop = [
 menu_select = 0
 
 
-    # print("")
-    # print("====================")
-    # print("   Shopping List    ")
-    # print("====================")
-    # print(" 1. Add items")
-    # print(" 2. Display items")
-    # print(" 3. Search for an item")
-    # print(" 4. Delete an item")
-    # print(" 5. Count total items")
-    # print(" 6. Exit")
-    # print("=====================")
-    # print("")
-
 while True:
 
     print("")
@@ -61,10 +48,25 @@ while True:
                 print("----------------")
 
     elif menu_select == 3 :
-          break
+        search = input("Search item: ").lower()
+
+        for item in shop:
+            if search in item["name"].lower():
+                print("Found:", item)
     elif menu_select == 4 :
-          break
+
+        search = input("Delete item: ").lower()
+
+        for item in shop:
+            if search == item["name"].lower():
+                shop.remove(item)
+                print("Item successfully deleted!")
+                break
+        else:
+            print("Item not found!")
+
+         
     elif menu_select == 5 :
-          break
+          print(len(shop))
     elif menu_select == 6 :
           break
