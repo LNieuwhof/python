@@ -64,7 +64,6 @@ while True:
                 break
         else:
             print("Item not found!")
-
          
     elif menu_select == 5 :
           print(len(shop))

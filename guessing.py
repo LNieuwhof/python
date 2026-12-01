@@ -7,7 +7,7 @@ Tell them higher or lower.
 Count the attempts
 """
 
-generate_number = random.randint(1,4)
+generate_number = random.randint(1,10)
 
 while True:
 
