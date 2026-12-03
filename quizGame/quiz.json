@@ -14,6 +14,14 @@
      "choiceb": "len()",
      "choicec": ".append()",
      "choiced": "input()"
+    },
+    {
+     "question": "What colour are clouds?",
+     "answer": "a",
+     "choicea": "White",
+     "choiceb": "Black",
+     "choicec": "Blue",
+     "choiced": "Red"
     }
 ]
  
