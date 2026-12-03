@@ -1,0 +1,19 @@
+[
+    {
+     "question": "What is capital of France?",
+     "answer": "b",
+     "choicea": "Berlin",
+     "choiceb": "Paris",
+     "choicec": "Johannesburg",
+     "choiced": "Amsterdam"
+    },
+    {
+     "question": "What do you need to get input in Python?",
+     "answer": "d",
+     "choicea": "sort()",
+     "choiceb": "len()",
+     "choicec": ".append()",
+     "choiced": "input()"
+    }
+]
+ 
