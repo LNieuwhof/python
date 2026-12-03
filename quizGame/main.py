@@ -15,7 +15,8 @@ count = 0
 
 tel = len(quiz)
 
-for i in range(tel):
+#for i in range(tel):
+for i, question in enumerate(quiz, start=0):
     print('=====================================================================')
     print('=                Please answer the following question',i+1,'            =')
     print('=====================================================================')
